@@ -24,7 +24,7 @@ export NODE_REPL_MODE='sloppy';
 # Make Python use UTF-8 encoding for output to stdin, stdout, and stderr.
 export PYTHONIOENCODING='UTF-8';
 
-export PATH="/data/data/com.termux/files/home/.cargo/bin:$PATH"
+export PATH="/data/data/com.termux/files/home/.cargo/bin:/data/data/com.termux/files/home/.local/bin:$PATH"
 export TYPST_FONT_PATHS="/system/fonts/"
 
 eval "$(dircolors ~/termux-dotfiles/dircolors)"
