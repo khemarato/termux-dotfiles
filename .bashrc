@@ -9,6 +9,9 @@ HISTFILESIZE=2000000
 export HISTTIMEFORMAT='%F %T '
 export HISTCONTROL=ignoredups:erasedups
 
+# Termux has no D-Bus session: use a dummy address if none is set, so apps don't crash looking for one
+# export DBUS_SESSION_BUS_ADDRESS="${DBUS_SESSION_BUS_ADDRESS:-unix:path=/nonexistent}"
+
 # Make vim the default editor.
 export EDITOR='vim';
 
